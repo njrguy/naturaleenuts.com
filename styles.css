@@ -1000,6 +1000,41 @@ h1, h2, h3, h4, h5, h6 {
     flex-shrink: 0;
 }
 
+.sku-list {
+    max-width: 820px;
+    margin: var(--space-xl) auto 0;
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--color-cream-dark);
+    text-align: center;
+}
+
+.sku-list-title {
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    font-style: italic;
+    color: var(--color-brown-rich);
+    margin-bottom: var(--space-md);
+}
+
+.sku-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 0.75rem;
+}
+
+.sku-items li {
+    font-size: 0.875rem;
+    color: var(--color-text-light);
+    padding: 0.35rem 0.85rem;
+    background-color: var(--color-warm-white);
+    border: 1px solid var(--color-cream-dark);
+    border-radius: 999px;
+}
+
 /* Contact Section */
 .contact {
     padding: var(--space-3xl) 0;
